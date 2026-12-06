@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Cloud, BrainCircuit, Search, Shield } from "lucide-react";
 
 export default function Home() {
@@ -38,6 +39,7 @@ export default function Home() {
       </p>
 
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl">
+
         {features.map((feature) => (
           <div
             key={feature.title}
@@ -57,11 +59,19 @@ export default function Home() {
             </p>
           </div>
         ))}
+
       </div>
 
       <p className="mt-12 text-slate-500">
         Your files. Your intelligence. Your cloud.
       </p>
+
+      <Link
+        href="/login"
+        className="mt-8 bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold"
+      >
+        Get Started
+      </Link>
 
     </main>
   );
